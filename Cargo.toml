@@ -26,7 +26,7 @@ rand = "0.10.2"
 bytes = "1.12.1"
 url = "2.5.8"
 warp = { version = "0.4.3", features = ["server"] }
-hightorrent = "0.4.1"
+hightorrent = "0.5.0"
 derive_more = { version = "2.1.1", features = ["display"] }
 async-trait = "0.1.92"
 redis = { version = "1.5.0", features = ["tokio-comp"], optional = true }
